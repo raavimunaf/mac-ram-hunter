@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mac-ram-hunter"
+version = "0.1.0"
+description = "Hunt high-unified-memory Apple Silicon (M1-M6) MacBook, Mac Studio, and Mac mini deals on Facebook Marketplace & OLX ranked by price/GB, with automated description inspection & scam/MDM detection via BrowserMCP."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Raavi Munaf" }]
+keywords = ["apple-silicon", "macbook", "mac-studio", "mac-mini", "local-llm", "browsermcp", "mcp", "olx", "facebook-marketplace", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+mac-ram-hunter = "mac_ram_hunter.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/raavimunaf/mac-ram-hunter"
+Repository = "https://github.com/raavimunaf/mac-ram-hunter"
+
+[tool.setuptools.packages.find]
+include = ["mac_ram_hunter*"]

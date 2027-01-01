@@ -1,0 +1,44 @@
+[
+  {
+    "q": "mac studio",
+    "items": [
+      {
+        "href": "https://www.facebook.com/marketplace/item/100001/",
+        "lines": ["₹138,500", "MacBook Pro 16 M1 Max 64 GB RAM / 512 GB SSD 24C GPU", "Mumbai, MH"]
+      },
+      {
+        "href": "https://www.facebook.com/marketplace/item/100002/",
+        "lines": ["₹225,000", "Mac Studio M1 Max", "Mumbai, MH"]
+      },
+      {
+        "href": "https://www.facebook.com/marketplace/item/100003/",
+        "lines": ["₹450,000", "MacBook Pro 14 M4 Max 128GB RAM / 8TB SSD AppleCare+ Feb 2028", "Mumbai, MH"]
+      },
+      {
+        "href": "https://www.facebook.com/marketplace/item/100004/",
+        "lines": ["₹39,999", "MacBook Pro 16 (TOUCH BAR) i9 16GB RAM 512GB SSD", "Mumbai, MH"]
+      },
+      {
+        "href": "https://www.facebook.com/marketplace/item/100005/",
+        "lines": ["₹185,000", "MacBook Pro 16 M2 Max 64GB RAM 1TB SSD", "Mumbai, MH"]
+      },
+      {
+        "href": "https://www.facebook.com/marketplace/item/100006/",
+        "lines": ["₹75,000", "Mac mini M4 16GB/256GB", "Surat, GJ"]
+      }
+    ]
+  },
+  {
+    "q": "olx mac studio",
+    "items": [
+      {
+        "href": "https://www.olx.in/item/sample-studio-scam-iid-900001",
+        "lines": ["₹ 90,000", "Apple Mac Studio M3 Ultra 96 GB Ram 1 TB SSD", "BANDRA KURLA COMPLEX, MUMBAI"]
+      },
+      {
+        "href": "https://www.olx.in/item/sample-m3max-mdm-iid-900002",
+        "lines": ["₹ 1,20,000", "MacBook Pro 16 M3 Max 36GB 1TB", "SANTACRUZ EAST, MUMBAI"]
+      }
+    ]
+  }
+]
